@@ -1,0 +1,30 @@
+.head {
+  font-size: small;
+  font-weight: 400;
+}
+.about {
+  font-size: 6rem;
+  font-family: 'Times New Roman', Times, serif;
+}
+.about-text{
+  font-size: 1.5rem;
+  font-weight: normal;
+}
+.body{
+  background-color: black;
+  color: white;
+}
+.work-head{
+  font-size: 4rem;
+}
+.contact-head{
+  font-size: 6rem;
+}
+.index-head{
+  font-size: 5rem;
+  font-weight: 600;
+}
+.index-head-2{
+  font-size: 4rem;
+  font-weight: 500;
+}
